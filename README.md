@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm Falcon297
 
-<!--
-**Falcon297/Falcon297** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student · learning Korean & Polish
 
-Here are some ideas to get you started:
+**What are you working on right now?**
+Building a tiny web service; Exploring testing; Learning Julia and R.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Big on puzzles. Trying to keep the plants alive.
+
+**What do you work with?**
+Python & Flask, C++, Python & FastAPI, Swift & iOS, C++ & Python, Rust & WebAssembly.
+
+**Which languages do you speak?**
+Native Lithuanian, conversational Swedish.
+
+**What do you do?**
+I'm a computer science student. Learning, building, repeating. Based in Bern Switzerland.
+
+_Feel free to reach out if something here resonates._
